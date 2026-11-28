@@ -1,5 +1,5 @@
 import { resize } from './resize.js';
-import { createSaveLogo } from './saveProgress.js';
+import { createSaveLogo } from './createSaveLogo.js';
 
 function addSubheading(preview) {
   const check_btn_save = document.querySelector(".save-btn")

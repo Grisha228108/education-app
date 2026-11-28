@@ -1,5 +1,5 @@
 import { resize } from './resize.js';
-import { createSaveLogo } from './saveProgress.js';
+import { createSaveLogo } from './createSaveLogo.js';
 
 function addList(preview) {
     const check_btn_save = document.querySelector(".save-btn");
@@ -27,12 +27,13 @@ function addList(preview) {
     nameList.placeholder = "Введите название списка";
     nameList.style.width = preview.offsetWidth-300 + "px";
     nameList.addEventListener("input", () => resize(nameList));
-
+    
+    wrapper.appendChild(nameList)
     wrapper.appendChild(ul);
-    wrapper.appendChild(addElementButton);
 
     preview.appendChild(wrapper);
-    createSaveLogo(ul, "ul", wrapper)
+    createSaveLogo(nameList, "p", wrapper)
+    createSaveLogo(ul, "ul", wrapper, addElementButton)
 };
 
 function createElementList(ul, preview) {

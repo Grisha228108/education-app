@@ -56,8 +56,17 @@ body {
     transition: box-shadow 0.3s ease-in-out;
 }
 
+.auxil-btn {
+    
+}
+
+
 .save-btn {
-    width: 40%;
+    margin: 10px 0 35px 0;
+    width: 30%;
+    display: block;
+    text-align: center;
+
 }
 
 .lesson-form {
@@ -149,12 +158,14 @@ body {
     cursor: pointer;
     display: inline-block;
     transition: box-shadow 0.3s ease-in-out;
+
 }
 
 .subheading_create {
     height: 1.95em;
 }
 
+.save-btn:hover,
 .auxil-btn:hover,
 .lesson-btn:hover {
     background-color: rgb(80, 170, 230);
