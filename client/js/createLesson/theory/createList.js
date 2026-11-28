@@ -10,6 +10,7 @@ function addList(preview) {
     };
 
     const wrapper = document.createElement('div');
+    wrapper.className = 'list-wrapper';
 
     const ul = document.createElement("ul")
     const nameList = document.createElement("textarea")
