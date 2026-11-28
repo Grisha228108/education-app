@@ -45,6 +45,15 @@ h1 {
     box-sizing: border-box;
 }
 
+
+.element-ul {
+    list-style-position:inside;
+    list-style-type: disc;
+    font-size: 30px;
+    margin: 10px 0;
+    
+}
+
 .paragraph {
     background-color: transparent;
     background-image: none;   
@@ -53,18 +62,14 @@ h1 {
     font-family: "Jura", sans-serif;
     font-optical-sizing: auto;
     font-weight: 450;
-    color: rgb(203, 255, 245);
-    text-shadow: rgb(0, 255, 255) 1.2px 1px 1px, rgb(0, 255, 255) 1.2px 1px 10px;
+    color: rgb(203, 249, 255);
+    text-shadow: rgb(0, 255, 255) 1.2px 1px 1px, rgb(0, 58, 85) 1.2px 2px 10px;
     resize: none;
     overflow: hidden;
     box-sizing: border-box;
+    
 }
 
-.element-ul {
-    list-style-position:inside;
-    list-style-type: circle;
-    margin: 10px;
-}
 
 .img {
     border-radius: 30px;

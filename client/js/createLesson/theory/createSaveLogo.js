@@ -22,10 +22,10 @@ export function createSaveLogo(element, tag, preview, btnAppend=null) {
           // а только после этого меняем тэг при этом сохраняя изменения
           for (let i = 0; i < element.children.length; i++) {
             element.children[i].innerHTML = element.children[i].children[0].value
-            element.children[i].className = element.className
+            element.children[i].className += " paragraph"
           }
           
-          // удаляем лишнюю кнопку, добавляющую новый элемент списка "addElementButton"
+          // удаляем лишнюю кнопку, добавляющую новый элемент списка. "addElementButton"
           if (btnAppend) {
             btnAppend.remove()
           }
