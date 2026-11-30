@@ -11,8 +11,9 @@ const { url } = require('inspector')
 const { URL } = require('url')
 const mysql = require('mysql')
 const { error } = require('console')
-
-
+const { request } = require('http')
+const connection = require('./config/db')
+const errorHandler = require('./middlewares/errorHandler')
 
 
 
@@ -61,17 +62,6 @@ app.get('/fetchLessonForId', (req, res) => {
 app.get("/createLesson", (req, res) => {
     res.sendFile(path.join(__dirname + "/../client/addLesson.html"))
 })
-
-const connection = mysql.createConnection({
-  host: 'localhost',
-  user: 'root',
-  password: '',
-  database: 'education_app_v5',
-});
-
-
-
-connection.connect()
 
 app.get("/fetchSubjects", (req, res) => {
     connection.query("SELECT * FROM subjects", (err, rows) => {
@@ -238,6 +228,8 @@ app.get("/fetchPracticeAnswers", (req, res) => {
 //     console.log(db)
 //     res.send("Данные успешно записаны")
 // })
+
+app.use(errorHandler)
 
 app.listen(PORT, () => {
     console.log(`Сервер запущен по адресу: http://localhost:${PORT}`)

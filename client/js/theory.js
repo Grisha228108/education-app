@@ -99,7 +99,7 @@ async function fetchLessonBlocksItems(block_id, item) {
     
 }
 
-function renderImage(blockId) {
+export function renderImage(blockId) {
     const image = document.getElementById(blockId)
     if (!isOpen) {
         const shadow = document.createElement("div")
