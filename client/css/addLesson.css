@@ -175,3 +175,32 @@ body {
     height: 1.93em;
     margin: 20px 25px;
 }
+
+.img-input {
+    display: flex;
+    background-color: #1385f67c;
+    margin: 20px 0;
+    padding: 4px;
+    border-radius: 3px;
+    font-family: "Science Gothic", sans-serif;
+    font-weight: 500;
+    border: 2px solid rgb(141, 255, 255);
+    font-size: 15px;
+    justify-content: center;
+    width: 320px;
+}
+
+
+
+.img-input::file-selector-button {
+    background-color: #13baf6;
+    color: white;
+    padding: 5px 10px;
+    border-color: aqua;
+    border-radius: 6px;
+    font-family: "Science Gothic", sans-serif;
+}
+
+.img-input {
+    background-color: #1384f6;
+}

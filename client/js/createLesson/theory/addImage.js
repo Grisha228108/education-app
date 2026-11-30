@@ -1,8 +1,12 @@
-export function addImage(parent) {
-  const check_btn_save = document.querySelector(".save-btn")
+import { renderImage } from "../../generalFunction.js"
 
-  if (check_btn_save == null) {
+export function addImage(parent) {
+  const previewDiv = document.querySelector(".preview-developments")
+  const inputInPreview = previewDiv.querySelector("input, textarea")
+  console.log(previewDiv)
+  if (inputInPreview == null) {
     const input = document.createElement('input');
+    input.className = "img-input"
     input.type = 'file';
     input.accept = 'image/*';
 
@@ -27,6 +31,9 @@ function showPreview(event) {
   const image = document.createElement('img');
 
   image.src = src;
+  image.className = "img"
+  image.id = src
+  image.addEventListener("click", () => renderImage(image.id))
 
   return image;
 };
