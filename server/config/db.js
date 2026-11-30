@@ -7,5 +7,5 @@ const connection = mysql.createConnection({
   database: 'education_app_v5',
 });
 
-
+connection.connect()
 module.exports = connection
