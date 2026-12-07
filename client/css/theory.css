@@ -7,9 +7,9 @@ body {
     line-height: 1.3
 }
 
-h1 {
+.theory-title {
     margin-left: -150px;
-    padding: 35px 0;
+    padding: 35px 10px;
     font-size: 50px;
     text-align: center;
     font-family: "Science Gothic", sans-serif;
@@ -20,6 +20,8 @@ h1 {
     background-size: cover;
     background-position: center;
     border-bottom:4px solid cadetblue;
+    white-space: pre-line;
+    overflow-wrap: break-word
 }
 
 .subheading {
@@ -43,6 +45,7 @@ h1 {
     resize: none;
     overflow: hidden;
     box-sizing: border-box;
+    overflow-wrap: break-word
 }
 
 
@@ -67,7 +70,6 @@ h1 {
     resize: none;
     overflow: hidden;
     box-sizing: border-box;
-    
 }
 
 

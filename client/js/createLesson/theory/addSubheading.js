@@ -9,7 +9,8 @@ function addSubheading(preview) {
     const headLine = document.createElement("textarea")
     headLine.className = "subheading subheading_create"
     headLine.placeholder = "Введите заголовок"
-    headLine.style.width = preview.offsetWidth-250 + "px"
+    headLine.style.height = "1.95em"
+    headLine.style.width = preview.offsetWidth-150 + "px"
     headLine.addEventListener("input", () => resize(headLine))
 
     createSaveLogo(headLine, "h2", preview)

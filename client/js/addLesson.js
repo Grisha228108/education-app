@@ -2,6 +2,7 @@ import { addSubheading } from './createLesson/theory/addSubheading.js';
 import { addParagraph } from './createLesson/theory/addParagraph.js';
 import { addList } from './createLesson/theory/createList.js';
 import { addImage } from './createLesson/theory/addImage.js';
+import { addLessonTopic } from './createLesson/theory/addLessonTopic.js';
 
 
 const subjectsList = document.getElementById("lessons-select")
@@ -32,6 +33,8 @@ function previewSite() {
     const buttonParagraph = document.getElementById("paragraph")
     const buttonList = document.getElementById("list")
     const buttonImage = document.getElementById("image")
+
+    addLessonTopic(previewDiv)
 
     buttonHeadline.addEventListener("click", () => addSubheading(previewDiv))
     buttonParagraph.addEventListener("click", () => addParagraph(previewDiv))
