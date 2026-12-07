@@ -5,19 +5,14 @@ const path = require("path")
 const db = require('./config/db');
 const errorHandler = require('./middleware/errorHandler');
 
+const pagesRoutes = require('./routes/pages.routes.js');
+const subjectsRoutes = require('./routes/subjects.routes.js');
 
 app.use(express.static(path.join(__dirname + "/../client")))
 app.use(express.json())
 
-
-app.get("/", (req, res) => {
-    res.sendFile(path.join(__dirname + "/../client/index.html"))
-})
-
-app.get("/subject/:subjectName/:id", (req, res) => {
-    res.sendFile(path.join(__dirname + "/../client/subject.html"))
-
-})
+app.use(pagesRoutes);
+app.use(subjectsRoutes);
 
 app.get('/fetchLessons/:id', (req, res) => {
   const { id } = req.params;
@@ -44,21 +39,6 @@ app.get('/fetchLessonForId', (req, res) => {
         res.json(rows)
   })
 });
-
-app.get("/createLesson", (req, res) => {
-    res.sendFile(path.join(__dirname + "/../client/addLesson.html"))
-})
-
-app.get("/fetchSubjects", (req, res) => {
-    db.query("SELECT * FROM subjects", (err, rows) => {
-        if (err) {
-            console.log(err)
-            return
-        }
-        console.log(rows)
-        res.send(rows)
-    })
-})
 
 app.get("/fetchLessonBlocks", (req, res) => {    
     const { id } = req.query;
