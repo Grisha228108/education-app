@@ -7,7 +7,8 @@ export function addParagraph(preview) {
         const paragraph = document.createElement("textarea")
         paragraph.className = "paragraph paragraph_create"
         paragraph.placeholder = "Введите абзац"
-        paragraph.style.width = preview.offsetWidth-400 + "px"
+        paragraph.style.width = preview.offsetWidth-200 + "px"
+        paragraph.style.height = "1.95em"
         paragraph.addEventListener("input", () => resize(paragraph))
 
         createSaveLogo(paragraph, 'p', preview);
