@@ -9,6 +9,7 @@ export function addImage(parent) {
     input.className = "img-input"
     input.type = 'file';
     input.accept = 'image/*';
+    input.required = true
 
     input.addEventListener('change', (event) => {
       const image = showPreview(event);

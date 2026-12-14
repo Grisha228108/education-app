@@ -8,6 +8,7 @@ export function addParagraph(preview) {
         paragraph.className = "paragraph paragraph_create"
         paragraph.placeholder = "Введите абзац"
         paragraph.style.width = preview.offsetWidth-200 + "px"
+        paragraph.required = true
         paragraph.style.height = "1.95em"
         paragraph.addEventListener("input", () => resize(paragraph))
 

@@ -4,6 +4,8 @@ import { addList } from './createLesson/theory/createList.js';
 import { addImage } from './createLesson/theory/addImage.js';
 import { addLessonTopic } from './createLesson/theory/addLessonTopic.js';
 
+const previewDiv = document.querySelector(".preview-developments")
+
 
 const subjectsList = document.getElementById("lessons-select")
 function createOptions(subjects) {
@@ -28,7 +30,7 @@ async function fetchSubjects() {
 fetchSubjects()
 
 function previewSite() {
-    const previewDiv = document.querySelector(".preview-developments")
+    
     const buttonHeadline = document.getElementById("headline")
     const buttonParagraph = document.getElementById("paragraph")
     const buttonList = document.getElementById("list")
@@ -43,3 +45,8 @@ function previewSite() {
 }
 
 previewSite()
+
+previewDiv.addEventListener("submit", async (event) => {
+    event.preventDefault()
+    
+})

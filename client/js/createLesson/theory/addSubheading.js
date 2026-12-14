@@ -10,6 +10,7 @@ function addSubheading(preview) {
     headLine.className = "subheading subheading_create"
     headLine.placeholder = "Введите заголовок"
     headLine.style.height = "1.95em"
+    headLine.required = true
     headLine.style.width = preview.offsetWidth-150 + "px"
     headLine.addEventListener("input", () => resize(headLine))
 

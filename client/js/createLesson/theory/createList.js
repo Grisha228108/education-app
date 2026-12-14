@@ -26,6 +26,7 @@ function addList(preview) {
 
     nameList.className = "paragraph paragraph_create";
     nameList.placeholder = "Введите название списка";
+    nameList.required = true
     nameList.style.width = preview.offsetWidth-300 + "px";
     nameList.addEventListener("input", () => resize(nameList));
     
@@ -46,6 +47,7 @@ function createElementList(ul, preview) {
 
     paragraph.className = "paragraph paragraph_create";
     paragraph.placeholder = "Введите элемент списка";
+    paragraph.required = true
     paragraph.style.width = preview.offsetWidth-325 + "px";
     paragraph.addEventListener("input", () => resize(paragraph));
 
