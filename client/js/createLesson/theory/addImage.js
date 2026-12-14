@@ -1,4 +1,5 @@
 import { renderImage } from "../../generalFunction.js"
+import { getOrder } from "../getOrder.js"
 
 export function addImage(parent) {
   const previewDiv = document.querySelector(".preview-developments")
@@ -6,15 +7,18 @@ export function addImage(parent) {
   console.log(previewDiv)
   if (inputInPreview == null) {
     const input = document.createElement('input');
+    const order = getOrder()
+
     input.className = "img-input"
     input.type = 'file';
     input.accept = 'image/*';
     input.required = true
+    input.name = `image-${order}`
 
     input.addEventListener('change', (event) => {
       const image = showPreview(event);
       parent.appendChild(image);
-      input.remove();
+      input.hidden = true;
       // Удалить input
     });
 

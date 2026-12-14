@@ -4,6 +4,8 @@ import { addList } from './createLesson/theory/createList.js';
 import { addImage } from './createLesson/theory/addImage.js';
 import { addLessonTopic } from './createLesson/theory/addLessonTopic.js';
 
+localStorage.setItem("order", 0)
+
 const previewDiv = document.querySelector(".preview-developments")
 
 
@@ -48,5 +50,5 @@ previewSite()
 
 previewDiv.addEventListener("submit", async (event) => {
     event.preventDefault()
-    
+
 })

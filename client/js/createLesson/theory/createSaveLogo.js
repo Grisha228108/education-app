@@ -18,10 +18,16 @@ export function createSaveLogo(element, tag, preview, btnAppend=null) {
               return
             }
           }
-
+          console.log(element.children)
           // а только после этого меняем тэг при этом сохраняя изменения
           for (let i = 0; i < element.children.length; i++) {
-            element.children[i].innerHTML = element.children[i].children[0].value
+
+            const itemTextarea = element.children[i].children[0]
+            itemTextarea.hidden = true
+            
+            const itemParagraph = document.createElement("p")
+            itemParagraph.textContent = itemTextarea.value
+            element.children[i].appendChild(itemParagraph)
             element.children[i].className += " paragraph"
           }
           
@@ -37,7 +43,8 @@ export function createSaveLogo(element, tag, preview, btnAppend=null) {
         const newEl = document.createElement(tag);
         newEl.textContent = element.value;
         newEl.className = element.className
-        element.remove();
+        element.hidden = true
+        console.log(element.value)
         btn.remove();
         wrapper.appendChild(newEl);
         return;
