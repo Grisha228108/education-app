@@ -2,7 +2,7 @@ const express = require('express')
 const router = express.Router()
 const db = require("../config/db")
 
-app.get("/fetchSubjects", (req, res) => {
+router.get("/fetchSubjects", (req, res) => {
     db.query("SELECT * FROM subjects", (err, rows) => {
         if (err) {
             console.log(err)

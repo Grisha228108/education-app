@@ -3,7 +3,6 @@ const express = require('express')
 const app = express()
 const PORT = 3500
 const path = require("path")
-const db = require('./config/db');
 const errorHandler = require('./middleware/errorHandler');
 
 const pagesRoutes = require('./routes/pages.routes.js');
